@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="sv">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Café Norr</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="container site-header__inner">
+
+            <a class="site-brand" href="index.html">
+                Café Norr
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"
+                aria-label="Öppna meny">
+
+                <span class="menu-toggle__icon" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </span>
+
+                <span>Meny</span>
+            </button>
+
+            <nav class="site-navigation" aria-label="Huvudmeny">
+                <ul>
+                    <li>
+                        <a href="index.html" class="active">Start</a>
+                    </li>
+
+                    <li>
+                        <a href="menu.html">Meny</a>
+                    </li>
+
+                    <li>
+                        <a href="about.html">Om caféet</a>
+                    </li>
+
+                    <li>
+                        <a href="blog.html">Aktuellt</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <section class="hero">
+            <div class="hero__image">
+                <img src="images/cafe-norr-banner.png" alt="Café i vintermiljö">
+            </div>
+
+            <div class="container hero__content">
+                <p class="eyebrow">Kaffe · fika · lunch</p>
+
+                <h1>
+                    En varm paus i vintermörkret
+                </h1>
+
+                <p class="hero__text">
+                    Nybryggt kaffe, nybakat fika och en lugn plats mitt i vardagen.
+                </p>
+
+                <a class="button" href="menu.html">
+                    Se vår meny
+                </a>
+            </div>
+        </section>
+
+
+        <section class="intro section">
+            <div class="container intro__content">
+                <p class="eyebrow">Välkommen in</p>
+
+                <h2>
+                    Ett litet café med tid för det goda
+                </h2>
+
+                <p>
+                    På Café Norr vill vi skapa en plats där du kan slå dig ner en stund.
+                    Här serverar vi kaffe, nybakat fika och enklare luncher i en varm och lugn miljö.
+                </p>
+            </div>
+        </section>
+
+
+        <section class="latest section section--muted">
+            <div class="container">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">Från caféet</p>
+                        <h2>Aktuellt</h2>
+                    </div>
+
+                    <a class="text-link" href="blog.html">
+                        Visa alla inlägg
+                    </a>
+                </div>
+
+
+                <div class="post-grid">
+
+                    <article class="post-card">
+                        <a class="post-card__image" href="post.html">
+                            <img src="images/brownie.avif"
+                                alt="Perfekt bakad brownie med chokladsås ringlat på">
+                        </a>
+
+                        <div class="post-card__content">
+                            <p class="post-card__meta">
+                                <span>Säsong</span> · 1 december 2026
+                            </p>
+
+                            <h3>
+                                <a href="post.html">
+                                    Vinterns fika är här
+                                </a>
+                            </h3>
+
+                            <p>
+                                Saffransbullar, varm choklad och annat gott finns på menyn under december.
+                            </p>
+
+                            <a class="text-link" href="post.html">
+                                Läs mer
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="post-card">
+                        <a class="post-card__image" href="post.html">
+                            <img src="images/fika.avif"
+                                alt="Tre personer skålar med varsin café-dryck">
+                        </a>
+
+                        <div class="post-card__content">
+                            <p class="post-card__meta">
+                                <span>Fika</span> · 25 november 2026
+                            </p>
+
+                            <h3>
+                                <a href="post.html">
+                                    Om vårt kaffe
+                                </a>
+                            </h3>
+
+                            <p>
+                                Vi berättar mer om bönorna vi använder och hur vi brygger dagens kaffe.
+                            </p>
+
+                            <a class="text-link" href="post.html">
+                                Läs mer
+                            </a>
+                        </div>
+                    </article>
+
+
+                    <article class="post-card">
+                        <a class="post-card__image" href="post.html">
+                            <img src="images/evenemang.avif"
+                                alt="Ett dukat cafébord med fika">
+                        </a>
+
+                        <div class="post-card__content">
+                            <p class="post-card__meta">
+                                <span>Evenemang</span> · 18 november 2026
+                            </p>
+
+                            <h3>
+                                <a href="post.html">
+                                    Kvällsfika i december
+                                </a>
+                            </h3>
+
+                            <p>
+                                En kväll med fika och musik. Välkommen att boka bord hos oss.
+                            </p>
+
+                            <a class="text-link" href="post.html">
+                                Läs mer
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container site-footer__grid">
+
+            <div>
+                <a class="site-brand" href="index.html">
+                    Café Norr
+                </a>
+
+                <p class="site-footer__text">
+                    Kaffe, fika och en varm paus i vardagen.
+                </p>
+            </div>
+
+            <div class="footer-widget">
+                <h2>Öppettider</h2>
+
+                <p>
+                    Måndag–fredag: 08.00–18.00<br>
+                    Lördag: 09.00–17.00<br>
+                    Söndag: 10.00–16.00
+                </p>
+            </div>
+
+            <div class="footer-widget">
+                <h2>Hitta hit</h2>
+
+                <p>
+                    Storgatan 14<br>
+                    111 37 Stockholm<br>
+                    <a href="mailto:hej@cafenorr.se">
+                        hej@cafenorr.se
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+
+    </footer>
+
+</body>
+
+</html>
