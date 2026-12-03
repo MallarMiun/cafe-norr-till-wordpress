@@ -396,11 +396,13 @@ h3 {
 .menu-sections {
     display: grid;
     gap: 4rem;
+    max-width: 800px;
+    margin-inline: auto;
 }
-
 
 .menu-section {
     max-width: 800px;
+    width: 100%;
 }
 
 .menu-section > h2.eyebrow {
